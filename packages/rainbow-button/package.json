@@ -42,7 +42,7 @@
   "peerDependencies": {
     "react": ">=18",
     "react-dom": ">=18",
-    "viem": "2.x",
+    "viem": "^2.35.0",
     "wagmi": "^2.9.0"
   },
   "repository": {
